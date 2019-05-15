@@ -18,15 +18,15 @@ BezierEditing have 6 tools.
 
 ### ![](images/anchor.svg) add anchor
 
-![](images/anchor_add.svg) insert anchor to bezier line
+### ![](images/anchor_add.svg) insert anchor to bezier line
 
-![](images/anchor_del.svg) remove anchor from bezier line
+### ![](images/anchor_del.svg) remove anchor from bezier line
 
-![](images/handle.svg) move handle
+### ![](images/handle.svg) move handle
 
-![](images/handle_add.svg) move out handle from anchor
+### ![](images/handle_add.svg) pull handle from anchor
 
-![](images/handle_del.svg) move handle to anchor
+### ![](images/handle_del.svg) move handle to anchor
 
 ## ![](images/freehandicon.svg) Freehand tool
 ![](images/feehand_editing_tool.png)
