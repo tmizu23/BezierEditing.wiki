@@ -1,6 +1,6 @@
 ![BezierEditing](images/BezierEditing.png)
 
-BezierEditing is the QGIS plugin to edit features with Bezier curves.
+BezierEditing is QGIS plugin for editing features using Bezier curves.
 
 # usage
 ![tools button](images/tools.png)
