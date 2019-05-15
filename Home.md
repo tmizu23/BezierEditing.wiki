@@ -6,12 +6,18 @@ BezierEditing is QGIS plugin for editing features using Bezier curves.
 ![tools button](images/tools.png)
 
 BezierEditing have 6 tools.
-- Editing tool: Create or Edit a Bezier curve by plotting anchor and moving handle.
-- Freehand tool: Create or Edit a Bezier curve by drawing line.
-- Split tool: Split a Bezier curve.
-- Unsplit tool: Unsplit two Bezier curves.
-- Show_Anchor tool: Show or Hide handles of Bezier curve. 
-- Undo tool: undo editing of Bezier curve.
+- Editing tool  
+Create or Edit a Bezier curve by plotting anchor and moving handle.
+- Freehand tool  
+Create or Edit a Bezier curve by drawing line.
+- Split tool  
+Split a Bezier curve.
+- Unsplit tool  
+Unsplit two Bezier curves.
+- Show_Anchor tool  
+Show or Hide handles of the Bezier curve. 
+- Undo tool  
+Undo the editing of the Bezier curve.
 
 ## ![](images/beziericon.svg) Editing tool
 ![](images/Bezier_editing_tool.png)
