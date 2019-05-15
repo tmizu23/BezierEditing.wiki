@@ -41,6 +41,8 @@ BezierEditing have 6 tools.
 
 ### modify bezier line
 
+### restart bezier editing
+
 ## ![](images/spliticon.svg) Split tool
 
 ## ![](images/unspliticon.svg) Unsplit tool
