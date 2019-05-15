@@ -14,10 +14,22 @@ BezierEditing have 6 tools.
 - Bezier_Undo tool
 
 ## ![](images/beziericon.svg) Bezier_editing tool
-![Bezier_editing tool](images/Bezier_editing_tool.png)
+![](images/Bezier_editing_tool.png)
+
+![](images/anchor.svg)
+
+![](images/anchor_add.svg)
+
+![](images/anchor_del.svg)
+
+![](images/handle.svg)
+
+![](images/handle_add.svg)
+
+![](images/handle_del.svg)
 
 ## ![](images/freehandicon.svg) Bezier_Freehand_editing tool
-![freehand_editing tool](images/feehand_editing_tool.png)
+![](images/feehand_editing_tool.png)
 
 ## ![](images/spliticon.svg) Bezier_Split tool
 
