@@ -6,14 +6,14 @@ BezierEditing is the QGIS plugin to edit features with Bezier curves.
 ![tools button](images/tools.png)
 
 BezierEditing have 6 tools.
-- Bezier_editing tool
-- Bezier_Freehand_editing tool
-- Bezier_Split tool
-- Bezier_Unsplit tool
-- Bezier_Show_Anchor tool
-- Bezier_Undo tool
+- Editing tool
+- Freehand tool
+- Split tool
+- Unsplit tool
+- Show_Anchor tool
+- Undo tool
 
-## ![](images/beziericon.svg) Bezier_editing tool
+## ![](images/beziericon.svg) Editing tool
 ![](images/Bezier_editing_tool.png)
 
 ![](images/anchor.svg)
@@ -28,13 +28,13 @@ BezierEditing have 6 tools.
 
 ![](images/handle_del.svg)
 
-## ![](images/freehandicon.svg) Bezier_Freehand_editing tool
+## ![](images/freehandicon.svg) Freehand tool
 ![](images/feehand_editing_tool.png)
 
-## ![](images/spliticon.svg) Bezier_Split tool
+## ![](images/spliticon.svg) Split tool
 
-## ![](images/unspliticon.svg) Bezier_Unsplit tool
+## ![](images/unspliticon.svg) Unsplit tool
 
-## ![](images/showhandleicon.svg) Bezier_Show_Anchor tool
+## ![](images/showhandleicon.svg) Show_Anchor tool
 
-## ![](images/undoicon.svg) Bezier_Undo tool
+## ![](images/undoicon.svg) Undo tool
