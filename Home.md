@@ -28,8 +28,18 @@ BezierEditing have 6 tools.
 
 ### ![](images/handle_del.svg) move handle to anchor
 
+### finish bezier editing
+
+### restart bezier editing
+
+### flip bezier line direction
+
 ## ![](images/freehandicon.svg) Freehand tool
 ![](images/feehand_editing_tool.png)
+
+### drawing new line
+
+### modify bezier line
 
 ## ![](images/spliticon.svg) Split tool
 
@@ -38,3 +48,8 @@ BezierEditing have 6 tools.
 ## ![](images/showhandleicon.svg) Show_Anchor tool
 
 ## ![](images/undoicon.svg) Undo tool
+
+## other notice
+- snap setting
+- layer type
+- project crs
