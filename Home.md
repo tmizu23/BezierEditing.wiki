@@ -14,7 +14,7 @@ BezierEditing have 6 tools.
 - Bezier_Undo tool
 
 ## ![](images/beziericon.svg) Bezier_editing tool
-![Bezier_editing tool](images/bezier_editing_tool.png)
+![Bezier_editing tool](images/Bezier_editing_tool.png)
 
 ## ![](images/freehandicon.svg) Bezier_Freehand_editing tool
 ![freehand_editing tool](images/feehand_editing_tool.png)
