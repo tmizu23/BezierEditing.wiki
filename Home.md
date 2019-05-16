@@ -55,19 +55,13 @@ The editing method is explained below.
 Right click and enter attributes.
 
 ### Editing method
--![](images/anchor.svg) add anchor
--![](images/anchor_add.svg) insert anchor to bezier line
--![](images/anchor_del.svg) remove anchor from bezier line
--![](images/handle.svg) move handle
--![](images/handle_add.svg) pull handle from anchor
-
-### ![](images/handle_del.svg) move handle to anchor
-
-### finish bezier editing
-
-### restart bezier editing
-
-### flip bezier line direction
+- ![](images/anchor.svg) add anchor
+- ![](images/anchor_add.svg) insert anchor to bezier line
+- ![](images/anchor_del.svg) remove anchor from bezier line
+- ![](images/handle.svg) move handle
+- ![](images/handle_add.svg) pull handle from anchor
+- ![](images/handle_del.svg) move handle to anchor
+- flip bezier line direction
 
 
 ## ![](images/freehandicon.svg) Freehand tool
