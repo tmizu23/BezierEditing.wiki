@@ -19,6 +19,10 @@ Show or Hide handles of the Bezier curve.
 - Undo tool  
 Undo the editing of the Bezier curve.
 
+## Prepare of Layer and Project
+- BezierEditing supports Point or Polyline or Polygon layer
+- The CRS of the project is unexpected latitude and longitude, but the CRS of the layer is anything.
+
 ## ![](images/beziericon.svg) Editing tool
 ![](images/Bezier_editing_tool.png)
 
