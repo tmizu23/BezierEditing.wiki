@@ -46,6 +46,7 @@ Create and Edit a Bezier curve by plotting anchor and moving handle.
 
 ### flip bezier line direction
 
+
 ## ![](images/freehandicon.svg) Freehand tool
 Create and Edit a Bezier curve by drawing line.
 ![](images/feehand_editing_tool.png)
@@ -56,19 +57,19 @@ Create and Edit a Bezier curve by drawing line.
 
 ### restart bezier editing
 
+
 ## ![](images/spliticon.svg) Split tool
 Split a Bezier curve.
+
 
 ## ![](images/unspliticon.svg) Unsplit tool
 Unsplit two Bezier curves.
 
+
 ## ![](images/showhandleicon.svg) Show_Anchor tool
 Show or Hide handles of the Bezier curve. 
+
 
 ## ![](images/undoicon.svg) Undo tool
 Undo the editing of the Bezier curve.
 
-## other notice
-- snap setting
-- layer type
-- project crs
