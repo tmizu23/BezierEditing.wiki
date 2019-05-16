@@ -56,15 +56,15 @@ Right click and enter attributes.
 
 ### Editing method
 ![](images/anchor.svg) add anchor  
-click
+click  
 ![](images/handle.svg) move anchor  
-drag
+drag  
 ![](images/anchor_add.svg) insert anchor to bezier line  
 alt + click  
 ![](images/anchor_del.svg) remove anchor from bezier line  
 shift + click  
 ![](images/anchor.svg) force to add anchor not moving anchor 
-ctrl + click
+ctrl + click  
 ![](images/handle.svg) move handle  
 drag  
 ![](images/handle_add.svg) pull handle from anchor
