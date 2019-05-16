@@ -30,11 +30,12 @@ Create and Edit a Bezier curve by plotting anchor and moving handle.
 ![](images/Bezier_editing_tool.png)
 
 ### Create a Bezier curve
-0. Change the layer to edit mode for active Bezier Editing tool  
+0.  
+Change the layer to edit mode for active Bezier Editing tool  
 
-1. Plotting anchor 
-Click on the map canvas to add an anchor.
-If you drag, you can also move the handle.
+1. Plotting anchor  
+Click on the map canvas to add an anchor.  
+If you drag, you can also move the handle.  
 
 2. Moving anchor  
 If you drag the anchor, the position will change  
