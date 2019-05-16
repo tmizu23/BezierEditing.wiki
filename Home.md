@@ -114,3 +114,5 @@ Toggle the display of the handles of the Bezier curve.
 ## ![](images/undoicon.svg) Undo tool
 Undo the editing of the Bezier curve.
 
+## Notice
+Features created with other tools can not be converted to Bezier curves. Also, features that have been edited by other tools can not be correctly converted to Bezier curves.
