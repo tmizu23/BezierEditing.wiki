@@ -69,11 +69,11 @@ Right click on the feature.
 Click the Bezier curve where you want to split.
 
 ## ![](images/unspliticon.svg) Unsplit tool
-Unsplit the selected two Bezier curves.
+Unsplit the selected two Bezier curves.  
 If the end points are separated, they will be connected by a straight line 
 
 1. Selection
-Click the feature or Drag the area, The qgis selection tool also is valid.
+Click the feature or Drag the area. The qgis selection tool also is valid.
 
 2. Unsplit
 Right click
