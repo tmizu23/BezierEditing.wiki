@@ -29,15 +29,37 @@ Undo the editing of the Bezier curve.
 Create and Edit a Bezier curve by plotting anchor and moving handle.
 ![](images/Bezier_editing_tool.png)
 
-### ![](images/anchor.svg) add anchor
+### Create a Bezier curve
+1. Plotting anchor 
+Click on the map canvas to add an anchor.
+If you drag, you can also move the handle.
 
-### ![](images/anchor_add.svg) insert anchor to bezier line
+2. Moving anchor  
+If you drag the anchor, the position will change  
 
-### ![](images/anchor_del.svg) remove anchor from bezier line
+3. Moving handle  
+If you drag the handle, the shape of the Bezier curve will change.  
 
-### ![](images/handle.svg) move handle
+4. Finish Bezier editing  
+Right click and enter attributes.  
 
-### ![](images/handle_add.svg) pull handle from anchor
+### Edit a Bezier curve
+1. Start Bezier editing  
+Right click on the feature.
+
+2. Edit
+Edit as you like.  
+The editing method is explained below.  
+
+3. Finish Bezier editing  
+Right click and enter attributes.
+
+### Editing method
+-![](images/anchor.svg) add anchor
+-![](images/anchor_add.svg) insert anchor to bezier line
+-![](images/anchor_del.svg) remove anchor from bezier line
+-![](images/handle.svg) move handle
+-![](images/handle_add.svg) pull handle from anchor
 
 ### ![](images/handle_del.svg) move handle to anchor
 
