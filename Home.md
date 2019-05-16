@@ -55,14 +55,24 @@ The editing method is explained below.
 Right click and enter attributes.
 
 ### Editing method
-- ![](images/anchor.svg) add anchor
-- ![](images/anchor_add.svg) insert anchor to bezier line
-- ![](images/anchor_del.svg) remove anchor from bezier line
-- ![](images/handle.svg) move handle
-- ![](images/handle_add.svg) pull handle from anchor
-- ![](images/handle_del.svg) move handle to anchor
-- flip bezier line direction
-
+![](images/anchor.svg) add anchor  
+click
+![](images/handle.svg) move anchor  
+drag
+![](images/anchor_add.svg) insert anchor to bezier line  
+alt + click  
+![](images/anchor_del.svg) remove anchor from bezier line  
+shift + click  
+![](images/anchor.svg) force to add anchor not moving anchor 
+ctrl + click
+![](images/handle.svg) move handle  
+drag  
+![](images/handle_add.svg) pull handle from anchor
+alt + drag  
+![](images/handle_del.svg) delete handle  
+shift + click  
+- flip bezier line direction  
+right click on first anchor
 
 ## ![](images/freehandicon.svg) Freehand tool
 Create and Edit a Bezier curve by drawing line.
