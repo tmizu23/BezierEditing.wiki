@@ -58,7 +58,7 @@ Drag on the map canvas as you like.
 If you use the touch pen, you can draw well.  
 In the case of point layer, click to add a point.
 
-2. finish Bezier editing
+2. Finish Bezier editing  
 Right click and enter attributes.
 
 ### Modify bezier line
@@ -68,7 +68,7 @@ Right click on the feature.
 2. Modify  
 Start drawing near the part you want to modify.
 
-3. finish Bezier editing
+3. Finish Bezier editing  
 Right click and enter attributes.
 
 ## ![](images/spliticon.svg) Split tool
