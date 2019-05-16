@@ -52,17 +52,29 @@ Create and Edit a Bezier curve by plotting anchor and moving handle.
 Create and Edit a Bezier curve by drawing line.
 ![](images/feehand_editing_tool.png)
 
-### drawing new line
+### Drawing new line
+1. Drawing  
+Drag on the map canvas as you like.  
+If you use the touch pen, you can draw well.  
+In the case of point layer, click to add a point.
 
-### modify bezier line
+2. finish Bezier editing
+Right click and enter attributes.
 
-### restart bezier editing
+### Modify bezier line
+1. Start Bezier editing  
+Right click on the feature.
 
+2. Modify  
+Start drawing near the part you want to modify.
+
+3. finish Bezier editing
+Right click and enter attributes.
 
 ## ![](images/spliticon.svg) Split tool
 Split the Bezier curve.
 
-1. Convert to Bezier editing mode  
+1. Start Bezier editing  
 Right click on the feature.
 
 2. Split  
