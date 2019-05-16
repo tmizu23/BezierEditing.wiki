@@ -62,20 +62,20 @@ Create and Edit a Bezier curve by drawing line.
 ## ![](images/spliticon.svg) Split tool
 Split the Bezier curve.
 
-1. Convert to Bezier editing mode
+1. Convert to Bezier editing mode  
 Right click on the feature.
 
-2. Split
+2. Split  
 Click the Bezier curve where you want to split.
 
 ## ![](images/unspliticon.svg) Unsplit tool
 Unsplit the selected two Bezier curves.  
 If the end points are separated, they will be connected by a straight line 
 
-1. Selection
+1. Selection  
 Click the feature or Drag the area. The qgis selection tool also is valid.
 
-2. Unsplit
+2. Unsplit  
 Right click
 
 ## ![](images/showhandleicon.svg) Show_Anchor tool
