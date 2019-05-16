@@ -23,6 +23,7 @@ Undo the editing of the Bezier curve.
 - BezierEditing supports Point, Polyline, Polygon layer.
 - The CRS of the layer is anything.
 - The CRS of the project is unexpected latitude and longitude.
+- Change snap setting by QGIS properties as needed.
 
 ## ![](images/beziericon.svg) Editing tool
 Create and Edit a Bezier curve by plotting anchor and moving handle.
