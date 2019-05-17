@@ -16,7 +16,7 @@ BezierEditing には６つのツールがあります。
 選択した二つのベジエ曲線を結合します。
 - ハンドル表示切替ツール  
 ベジエ曲線のハンドルの表示、非表示を切り替えます。 
-- アンドゥツール  
+- アンドゥ  
 ベジエ曲線の編集を戻します。
 
 ## レイヤとプロジェクトの設定
@@ -114,7 +114,7 @@ Right click
 Toggle the display of the handles of the Bezier curve. 
 
 
-## ![](images/undoicon.svg) アンドゥツール
+## ![](images/undoicon.svg) アンドゥ
 Undo the editing of the Bezier curve.
 
 ## 注意事項
