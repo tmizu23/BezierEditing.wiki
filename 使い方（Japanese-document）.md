@@ -1,31 +1,32 @@
 ![BezierEditing](images/BezierEditing.png)
 
-BezierEditing はフィチャーをベジエ曲線で編集できるQGISのプラグインです。
+BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGISプラグインです。
 
 # 使い方
 ![tools button](images/tools.png)
 
 BezierEditing には６つのツールがあります。
-- Editing ツール  
+- 編集ツール  
 アンカーとハンドルでベジエ曲線を作成、編集します。
-- Freehand ツール  
-フリーハンドで描いた線からベジエ曲線を作成、修正します。
-- Split ツール  
+- フリーハンドツール  
+フリーハンドの線からベジエ曲線を作成、編集します。
+- 分割ツール  
 ベジエ曲線を二つに分割します。
-- Unsplit ツール  
-二つのベジエ曲線を結合します。
-- Show_Anchor ツール  
+- 結合ツール  
+選択した二つのベジエ曲線を結合します。
+- ハンドル表示切替ツール  
 ベジエ曲線のハンドルの表示、非表示を切り替えます。 
-- Undo ツール  
-ベジエ曲線の編集をアンドゥします。
+- アンドゥツール  
+ベジエ曲線の編集を戻します。
 
-## Layer and Project
-- BezierEditing supports Point, Polyline, Polygon layer.
-- The CRS of the layer is anything.
-- The CRS of the project is unexpected latitude and longitude.
-- Change snap setting by QGIS properties as needed.
+## レイヤとプロジェクトの設定
+- ポイント、ライン、ポリゴンレイヤで使用できます。
+- レイヤを編集モードにすると、プラグインがアクティブになります。
+- レイヤの座標系には制限はありません。
+- プロジェクトの座標系に緯度経度は使用できません。
+- QGISのスナップ機能も有効なので、必要であれば設定してください。
 
-## ![](images/beziericon.svg) Editing tool
+## ![](images/beziericon.svg) 編集ツール
 Create and Edit a Bezier curve by plotting anchor and moving handle.
 ![](images/Bezier_editing_tool.png)
 
@@ -67,7 +68,7 @@ Right click and enter attributes.
 - ![](images/handle_del.svg) delete handle [shift + click]
 - flip bezier line direction [right click on first anchor]
 
-## ![](images/freehandicon.svg) Freehand tool
+## ![](images/freehandicon.svg) フリーハンドツール
 Create and Edit a Bezier curve by drawing line.
 ![](images/feehand_editing_tool.png)
 
@@ -90,7 +91,7 @@ Start drawing near the part you want to modify.
 3. Finish Bezier editing  
 Right click and enter attributes.
 
-## ![](images/spliticon.svg) Split tool
+## ![](images/spliticon.svg) 分割ツール
 Split the Bezier curve.
 
 1. Start Bezier editing  
@@ -99,7 +100,7 @@ Right click on the feature.
 2. Split  
 Click the Bezier curve where you want to split.
 
-## ![](images/unspliticon.svg) Unsplit tool
+## ![](images/unspliticon.svg) 結合ツール
 Unsplit the selected two Bezier curves.  
 If the end points are separated, they will be connected by a straight line 
 
@@ -109,12 +110,12 @@ Click the feature or Drag the area. The qgis selection tool also is valid.
 2. Unsplit  
 Right click
 
-## ![](images/showhandleicon.svg) Show_Anchor tool
+## ![](images/showhandleicon.svg) ハンドル表示切替ツール
 Toggle the display of the handles of the Bezier curve. 
 
 
-## ![](images/undoicon.svg) Undo tool
+## ![](images/undoicon.svg) アンドゥツール
 Undo the editing of the Bezier curve.
 
-## Notice
+## 注意事項
 Features created with other tools can not be converted to Bezier curves. Also, features that have been edited by other tools can not be correctly converted to Bezier curves.
