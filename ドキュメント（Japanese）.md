@@ -39,16 +39,16 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 6. 右クリックして編集を確定します。
 
 ### ベジエ曲線の編集
-1. BezierEditingで作成したフィーチャーの上で右クリックして、ベジエ編集モードにします。  
-2. アンカー、ハンドルを操作して編集します。  
-    - ![](images/anchor.svg) アンカーの追加 [click]
-    - ![](images/handle.svg) アンカーの移動 [drag]
-    - ![](images/anchor_add.svg) アンカーの挿入 [alt + click]
-    - ![](images/anchor_del.svg) アンカーの削除 [shift + click]  
-    - ![](images/anchor.svg) アンカー上に別のアンカーを追加 [ctrl + click]
-    - ![](images/handle.svg) ハンドルの移動 [drag]
-    - ![](images/handle_add.svg) ハンドルをアンカーから引き出す [alt + drag]
-    - ![](images/handle_del.svg) ハンドルの削除 [shift + click]
+1. フィーチャーを右クリックして、ベジエ編集モードにします。****BezierEditingで作成したフィーチャーに限ります。
+2. アンカー、ハンドルを以下の操作で編集します。  
+    - ![](images/anchor.svg) アンカーの追加 [クリック]
+    - ![](images/handle.svg) アンカーの移動 [ドラッグ]
+    - ![](images/anchor_add.svg) アンカーの挿入 [alt + クリック]
+    - ![](images/anchor_del.svg) アンカーの削除 [shift + クリック]  
+    - ![](images/anchor.svg) アンカー上に別のアンカーを追加 [ctrl + クリック]
+    - ![](images/handle.svg) ハンドルの移動 [ドラッグ]
+    - ![](images/handle_add.svg) ハンドルをアンカーから引き出す [alt + ドラッグ]
+    - ![](images/handle_del.svg) ハンドルの削除 [shift + クリック]
     - 始点を逆にする [始点のアンカーを右クリック]
 
 3. 右クリックして編集を確定します。
