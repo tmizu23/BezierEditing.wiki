@@ -42,14 +42,14 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 1. BezierEditingで作成したフィーチャーの上で右クリックして、ベジエ編集モードにします。  
 2. アンカー、ハンドルを操作して編集します。  
     - ![](images/anchor.svg) add anchor [click]
-- ![](images/handle.svg) move anchor [drag]
-- ![](images/anchor_add.svg) insert anchor to bezier line [alt + click]
-- ![](images/anchor_del.svg) remove anchor from bezier line [shift + click]  
-- ![](images/anchor.svg) force to add anchor not moving anchor [ctrl + click]
-- ![](images/handle.svg) move handle [drag]
-- ![](images/handle_add.svg) pull handle from anchor [alt + drag]
-- ![](images/handle_del.svg) delete handle [shift + click]
-- flip bezier line direction [right click on first anchor]
+    - ![](images/handle.svg) move anchor [drag]
+    - ![](images/anchor_add.svg) insert anchor to bezier line [alt + click]
+    - ![](images/anchor_del.svg) remove anchor from bezier line [shift + click]  
+    - ![](images/anchor.svg) force to add anchor not moving anchor [ctrl + click]
+    - ![](images/handle.svg) move handle [drag]
+    - ![](images/handle_add.svg) pull handle from anchor [alt + drag]
+    - ![](images/handle_del.svg) delete handle [shift + click]
+    - flip bezier line direction [right click on first anchor]
 
 3. 右クリックして編集を確定します。
 
