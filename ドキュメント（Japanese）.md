@@ -27,13 +27,6 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 - アンドゥ  
 ベジエ曲線の編集をやり直します。
 
-## レイヤとプロジェクトの設定
-- ポイント、ライン、ポリゴンレイヤを使用できます。
-- レイヤを編集モードにすると、プラグインがアクティブになります。
-- プロジェクトの座標系には、緯度経度以外を設定してください。
-- レイヤの座標系には、制限はありません。
-- QGISのスナップ機能も有効なので、必要であれば設定してください。
-
 ## ![](images/beziericon.svg) 編集ツール
 ![](images/editing.gif)
 
@@ -115,6 +108,13 @@ Toggle the display of the handles of the Bezier curve.
 
 ## ![](images/undoicon.svg) アンドゥ
 Undo the editing of the Bezier curve.
+
+## レイヤとプロジェクトの設定
+- ポイント、ライン、ポリゴンレイヤを使用できます。
+- レイヤを編集モードにすると、プラグインがアクティブになります。
+- プロジェクトの座標系には、緯度経度以外を設定してください。
+- レイヤの座標系には、制限はありません。
+- QGISのスナップ機能も有効なので、必要であれば設定してください。
 
 ## 注意事項
 Features created with other tools can not be converted to Bezier curves. Also, features that have been edited by other tools can not be correctly converted to Bezier curves.
