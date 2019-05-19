@@ -32,22 +32,16 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 
 ### ベジエ曲線の作成
 1. レイヤを編集モードにして、編集ツールを選択します。
-2. アンカーをプロットします。ドラッグすると、同時にハンドルも引き出せます。
+2. クリックするとアンカーが追加されます。ドラッグすると、同時にハンドルも引き出せます。
 3. アンカーをドラッグするとアンカーを移動できます。
-4. ハンドル表示切替ツールでハンドルを表示します。
+4. ハンドル表示切替ツールでハンドルを表示できます。
 5. ハンドルをドラッグするとベジエ曲線の形状が変わります。
 6. 右クリックして編集を確定します。
 
-### Edit a Bezier curve
-1. Start Bezier editing  
-Right click on the feature.
-
-2. Edit
-Edit as you like.  
-The editing method is explained below.  
-
-3. Finish Bezier editing  
-Right click and enter attributes.
+### ベジエ曲線の編集
+1. BezierEditingで作成したフィーチャーの上で右クリックして、ベジエ編集モードにします。  
+2. アンカー、ハンドルを操作して編集します。 
+3. 右クリックして編集を確定します。
 
 ### Editing method
 - ![](images/anchor.svg) add anchor [click]
