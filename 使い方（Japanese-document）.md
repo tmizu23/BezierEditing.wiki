@@ -3,7 +3,7 @@
 BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGISプラグインです。
 
 # 使い方
-以下のツールがあります。
+以下のツールがあります。  
 ![tools button](images/tools.png)
 
 
