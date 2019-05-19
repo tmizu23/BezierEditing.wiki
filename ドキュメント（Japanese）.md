@@ -36,7 +36,7 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 
 ## ![](images/beziericon.svg) 編集ツール
 Create and Edit a Bezier curve by plotting anchor and moving handle.
-![](images/Bezier_editing_tool.png)
+![](images/editing.gif)
 
 ### Create a Bezier curve
 0. Change the layer to edit mode for active Bezier Editing tool  
