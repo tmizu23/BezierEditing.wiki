@@ -40,6 +40,7 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 
 ### ベジエ曲線の編集
 1. フィーチャーを右クリックして、ベジエ編集モードにします。
+    > ベジエ曲線の編集は、BezierEditingで作成したフィーチャーに限ります。 
 2. 以下の操作で編集します。  
     - ![](images/anchor.svg) アンカーの追加 [クリック]
     - ![](images/handle.svg) アンカーの移動 [ドラッグ]
@@ -52,10 +53,6 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
     - 始点を逆にする [始点のアンカーを右クリック]
 
 3. 右クリックして編集を確定します。  
-  
->   
-> ベジエ曲線の編集は、BezierEditingで作成したフィーチャーに限ります。  
->   
   
 ## ![](images/freehandicon.svg) フリーハンドツール
 Create and Edit a Bezier curve by drawing line.
