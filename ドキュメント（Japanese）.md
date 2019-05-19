@@ -35,24 +35,15 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 - QGISのスナップ機能も有効なので、必要であれば設定してください。
 
 ## ![](images/beziericon.svg) 編集ツール
-Create and Edit a Bezier curve by plotting anchor and moving handle.
 ![](images/editing.gif)
 
-### Create a Bezier curve
-0. Change the layer to edit mode for active Bezier Editing tool  
-
-1. Plotting anchor  
-Click on the map canvas to add an anchor.  
-If you drag, you can also move the handle.  
-
-2. Moving anchor  
-If you drag the anchor, the position will change  
-
-3. Moving handle  
-If you drag the handle, the shape of the Bezier curve will change.  
-
-4. Finish Bezier editing  
-Right click and enter attributes.  
+### ベジエ曲線の作成
+0. レイヤを編集モードにして、編集ツールを選択します。
+1. アンカーをプロットします。ドラッグすると、同時にハンドルも引き出せます。
+2. アンカーをドラッグすると移動できます。
+3. ハンドル表示切替ツールでハンドルを表示します。
+4. ハンドルをドラッグするとベジエ曲線の形状が変わります。
+5. 右クリックして編集を確定します。
 
 ### Edit a Bezier curve
 1. Start Bezier editing  
