@@ -53,9 +53,9 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 
 3. 右クリックして編集を確定します。  
   
-<br>
+</br>
 > ベジエ編集モードは、BezierEditingで作成したフィーチャーに限ります。
-<br>
+</br>
   
 ## ![](images/freehandicon.svg) フリーハンドツール
 Create and Edit a Bezier curve by drawing line.
