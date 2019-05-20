@@ -58,28 +58,15 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 3. 右クリックで、編集を確定します。  
   
 ## ![](images/freehandicon.svg) フリーハンドツール
-Create and Edit a Bezier curve by drawing line.
-![](images/feehand_editing_tool.png)
+![](images/feehand.gif)
 
-### Drawing new line
-1. Drawing  
-Drag on the map canvas as you like.  
-If you use the touch pen, you can draw well.  
-In the case of point layer, click to add a point.
-
-2. Finish Bezier editing  
-Right click and enter attributes.
-
-### Modify bezier line
-1. Start Bezier editing  
-Right click on the feature.
-
-2. Modify  
-Start drawing near the part you want to modify.
-
-3. Finish Bezier editing  
-Right click and enter attributes.
-
+1. レイヤを編集モードにして、フリーハンドツールを選択します。
+2. ドラッグしてラインを描きます。
+3. ラインをなぞり直すとラインが修正されます。
+4. 右クリックで、編集を確定します。
+5. フィーチャーを右クリックすると、ベジエ編集モードになります。
+6. 編集ツールと相互に切り替えることができます。
+ 
 ## ![](images/spliticon.svg) 分割ツール
 Split the Bezier curve.
 
