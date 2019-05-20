@@ -87,3 +87,4 @@ Press the button to return the Bezier curve editing operation once.
 - The CRS of the project is unexpected latitude and longitude.
 - Features created with other tools can not be converted to Bezier curves. 
 - Features that have been edited by other tools can not be correctly converted to Bezier curves.
+- A polygon can not be reconverted unless it is finalized with the first and last anchors snapped.
