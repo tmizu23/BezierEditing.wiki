@@ -31,10 +31,10 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 ![](images/editing.gif)
 
 1. レイヤを編集モードにして、編集ツールを選択します。
-2. クリックするとアンカーが追加されます。追加時にドラッグすると、同時にハンドルも引き出せます。
+2. クリックするとアンカーが追加されます。追加時にドラッグするとハンドルも引き出せます。
 3. アンカーをドラッグするとアンカーを移動できます。
 4. ハンドル表示切替ツールでハンドルを表示し、ハンドルをドラッグするとベジエ曲線の形状が変わります。
-5. 以下の操作で編集します。  
+5. その他、以下の操作で編集できます。  
     - ![](images/anchor.svg) アンカーの追加 [クリック]
     - ![](images/handle.svg) アンカーの移動 [ドラッグ]
     - ![](images/anchor_add.svg) アンカーの挿入 [alt + クリック]
@@ -60,37 +60,30 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 7. フリーハンドツールと編集ツールは、相互に切り替えることができます。
  
 ## ![](images/spliticon.svg) 分割ツール
-Split the Bezier curve.
+![](images/split.gif)
 
-1. Start Bezier editing  
-Right click on the feature.
-
-2. Split  
-Click the Bezier curve where you want to split.
+1. レイヤを編集モードにして、分割ツールを選択します。
+2. フィーチャーを右クリックして、BezierEditingで編集できるようにします。
+3. 分割したい場所でクリックして分割します。
 
 ## ![](images/unspliticon.svg) 結合ツール
-Unsplit the selected two Bezier curves.  
-If the end points are separated, they will be connected by a straight line 
+![](images/unsplit.gif)
 
-1. Selection  
-Click the feature or Drag the area. The qgis selection tool also is valid.
-
-2. Unsplit  
-Right click
+1. レイヤを編集モードにして、結合ツールを選択します。
+2. フィーチャーをクリックまたはドラッグして、結合したいラインを2本選択します。
+3. 右クリックして結合します。
 
 ## ![](images/showhandleicon.svg) ハンドル表示切替ツール
-Toggle the display of the handles of the Bezier curve. 
+ボタンを押すとハンドルの表示、非表示が切り替わります。 
 
 
 ## ![](images/undoicon.svg) アンドゥ
-Undo the editing of the Bezier curve.
+ボタンを押すとベジエ曲線の編集作業が1回戻ります。
 
-## レイヤとプロジェクトの設定
-- ポイント、ライン、ポリゴンレイヤを使用できます。
-- レイヤを編集モードにすると、プラグインがアクティブになります。
+## その他、注意事項
+- BezierEditingは、ポイント、ライン、ポリゴンレイヤで使用できます。
+- QGISのスナップ機能も有効なので、必要であれば設定してください。
 - プロジェクトの座標系には、緯度経度以外を設定してください。
 - レイヤの座標系には、制限はありません。
-- QGISのスナップ機能も有効なので、必要であれば設定してください。
-
-## 注意事項
-Features created with other tools can not be converted to Bezier curves. Also, features that have been edited by other tools can not be correctly converted to Bezier curves.
+- 他のツールで作成したフィーチャーは、BezierEditingで編集できません。
+- BezierEditingで作成したフィーチャーを他のツールで編集すると、再度、ベジエ曲線に変換することはできません。
