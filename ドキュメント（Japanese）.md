@@ -58,7 +58,7 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 3. 右クリックで、編集を確定します。  
   
 ## ![](images/freehandicon.svg) フリーハンドツール
-![](images/feehand.gif)
+![](images/freehand.gif)
 
 1. レイヤを編集モードにして、フリーハンドツールを選択します。
 2. ドラッグしてラインを描きます。
