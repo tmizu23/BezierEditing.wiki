@@ -1,120 +1,89 @@
-![BezierEditing](images/BezierEditing.png)
-
 BezierEditing is QGIS plugin for editing features using Bezier curves.
 
+
+![BezierEditing](images/BezierEditing.png)
+
+
 # usage
+The following tools are available.
 ![tools button](images/tools.png)
 
-BezierEditing have 6 tools.
+
 - Editing tool  
-Create and Edit a Bezier curve by plotting anchor and moving handle.
+Create a Bezier curve by plotting anchor and moving handle.
+
 - Freehand tool  
-Create and Edit a Bezier curve by drawing line.
+Create a Bezier curve by drawing line.
+
 - Split tool  
 Split a Bezier curve.
+
 - Unsplit tool  
-Unsplit two Bezier curves.
-- Show_Anchor tool  
+Unsplit thne Bezier curves.
+
+- Show_Handle tool  
 Toggle the display of the handles of the Bezier curve. 
+
 - Undo tool  
 Undo the editing of the Bezier curve.
 
-## Layer and Project
-- BezierEditing supports Point, Polyline, Polygon layer.
-- The CRS of the layer is anything.
-- The CRS of the project is unexpected latitude and longitude.
-- Change snap setting by QGIS properties as needed.
+
 
 ## ![](images/beziericon.svg) Editing tool
-Create and Edit a Bezier curve by plotting anchor and moving handle.
-![](images/Bezier_editing_tool.png)
+![](images/editing.gif)
 
-### Create a Bezier curve
-0. Change the layer to edit mode for active Bezier Editing tool  
-
-1. Plotting anchor  
-Click on the map canvas to add an anchor.  
-If you drag, you can also move the handle.  
-
-2. Moving anchor  
-If you drag the anchor, the position will change  
-
-3. Moving handle  
-If you drag the handle, the shape of the Bezier curve will change.  
-
-4. Finish Bezier editing  
-Right click and enter attributes.  
-
-### Edit a Bezier curve
-1. Start Bezier editing  
-Right click on the feature.
-
-2. Edit
-Edit as you like.  
-The editing method is explained below.  
-
-3. Finish Bezier editing  
-Right click and enter attributes.
-
-### Editing method
-- ![](images/anchor.svg) add anchor [click]
-- ![](images/handle.svg) move anchor [drag]
-- ![](images/anchor_add.svg) insert anchor to bezier line [alt + click]
-- ![](images/anchor_del.svg) remove anchor from bezier line [shift + click]  
-- ![](images/anchor.svg) force to add anchor not moving anchor [ctrl + click]
-- ![](images/handle.svg) move handle [drag]
-- ![](images/handle_add.svg) pull handle from anchor [alt + drag]
-- ![](images/handle_del.svg) delete handle [shift + click]
-- flip bezier line direction [right click on first anchor]
+1. Change the layer to edit mode for active Bezier Editing tool  
+2. Click on the map canvas to add an anchor. If you drag, you can also move the handle.  
+3. If you drag the anchor, the position will change  
+4. Display the handle by the Show_Handle tool, and if you drag the handle, the shape of the Bezier curve will change.  
+5. In addition, you can edit with the following operations. 
+    - ![](images/anchor.svg) add anchor [click]
+    - ![](images/handle.svg) move anchor [drag]
+    - ![](images/anchor_add.svg) insert anchor to bezier line [alt + click]
+    - ![](images/anchor_del.svg) remove anchor from bezier line [shift + click]  
+    - ![](images/anchor.svg) force to add anchor not moving anchor [ctrl + click]
+    - ![](images/handle.svg) move handle [drag]
+    - ![](images/handle_add.svg) pull handle from anchor [alt + drag]
+    - ![](images/handle_del.svg) delete handle [shift + click]
+    - flip bezier line direction [right click on first anchor]
+6. Right click and enter attributes.  
+7. If you right click the feature again, you will be able to edit it with BezierEditing.
 
 ## ![](images/freehandicon.svg) Freehand tool
-Create and Edit a Bezier curve by drawing line.
-![](images/feehand_editing_tool.png)
+![](images/freehand.gif)
 
-### Drawing new line
-1. Drawing  
-Drag on the map canvas as you like.  
-If you use the touch pen, you can draw well.  
-In the case of point layer, click to add a point.
-
-2. Finish Bezier editing  
-Right click and enter attributes.
-
-### Modify bezier line
-1. Start Bezier editing  
-Right click on the feature.
-
-2. Modify  
-Start drawing near the part you want to modify.
-
-3. Finish Bezier editing  
-Right click and enter attributes.
+1. With the layer in edit mode, select the freehand tool.
+2. Drag to draw a line.
+3. Retrace the line and the line will be modified.
+4. If you want to redo the modify, press the undo button.
+5. Right click to confirm your edits.
+6. Right click on the feature again and you will be able to edit it in BezierEditing.
+7. Freehand tools and editing tools can be switched between each other.
 
 ## ![](images/spliticon.svg) Split tool
-Split the Bezier curve.
+![](images/split.gif)
 
-1. Start Bezier editing  
-Right click on the feature.
-
-2. Split  
-Click the Bezier curve where you want to split.
+1. With the layer in edit mode, select the split tool.
+2. Right click on the feature to make it editable in BezierEditing.
+3. Click and split where you want to split.
 
 ## ![](images/unspliticon.svg) Unsplit tool
-Unsplit the selected two Bezier curves.  
-If the end points are separated, they will be connected by a straight line 
+![](images/unsplit.gif)
 
-1. Selection  
-Click the feature or Drag the area. The qgis selection tool also is valid.
+1. With the layer in edit mode, select the Unsplit tool.
+2. Click or drag features to select two lines that you want to unsplit.
+3. Right click to unsplit.
 
-2. Unsplit  
-Right click
-
-## ![](images/showhandleicon.svg) Show_Anchor tool
-Toggle the display of the handles of the Bezier curve. 
-
+## ![](images/showhandleicon.svg) Show_Handle tool
+When the button is pressed, the handle is displayed or hidden.
 
 ## ![](images/undoicon.svg) Undo tool
-Undo the editing of the Bezier curve.
+Press the button to return the Bezier curve editing operation once.
 
 ## Notice
-Features created with other tools can not be converted to Bezier curves. Also, features that have been edited by other tools can not be correctly converted to Bezier curves.
+- BezierEditing supports Point, Polyline, Polygon layer.
+- Change snap setting by QGIS properties as needed.
+- The CRS of the layer is anything.
+- The CRS of the project is unexpected latitude and longitude.
+- Features created with other tools can not be converted to Bezier curves. 
+- Features that have been edited by other tools can not be correctly converted to Bezier curves.
