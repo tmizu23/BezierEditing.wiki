@@ -5,7 +5,7 @@ BezierEditing is QGIS plugin for editing features using Bezier curves.
 
 
 # usage
-The following tools are available.
+The following tools are available.  
 ![tools button](images/tools.png)
 
 
@@ -36,7 +36,7 @@ Undo the editing of the Bezier curve.
 2. Click on the map canvas to add an anchor. If you drag, you can also move the handle.  
 3. If you drag the anchor, the position will change  
 4. Display the handle by the Show_Handle tool, and if you drag the handle, the shape of the Bezier curve will change.  
-5. In addition, you can edit with the following operations. 
+5. In addition, you can edit with the following operations.   
     - ![](images/anchor.svg) add anchor [click]
     - ![](images/handle.svg) move anchor [drag]
     - ![](images/anchor_add.svg) insert anchor to bezier line [alt + click]
