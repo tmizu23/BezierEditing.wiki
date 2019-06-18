@@ -48,6 +48,7 @@ Undo the editing of the Bezier curve.
     - flip bezier line direction [right click on first anchor]
 6. Right click and enter attributes.  
 7. If you right click the feature again, you will be able to edit it with BezierEditing.
+8. You can also show "Smart Guide". Refer to the below.
 
 ## ![](images/freehandicon.svg) Freehand tool
 ![](images/freehand.gif)
@@ -79,6 +80,22 @@ When the button is pressed, the handle is displayed or hidden.
 
 ## ![](images/undoicon.svg) Undo tool
 Press the button to return the Bezier curve editing operation once.
+
+
+## Smart Guide
+
+1. The menu of the Smart Guide can be displayed by [Ctrl + Right click] on Editing tool.
+2. Check "smart guide" to activate.
+3. To enable snapping to angle or length, press "snap setting..." in the menu.
+    - Set angle and length snap unit. Angle unit is degree and Length unit is meter.
+    - If angle unit set to 45, snap to 45 degree interval.
+    - If length unit set to 100, snap to 100 meter interval.
+    - If set to 0, no snapping.
+4. When you mouse over an anchor, the guide is enabled for that anchor.
+    - You can enable guides for multiple anchors.
+    - Snapping is enabled only for the last mouse over anchor.
+5. To clear the guide for anchor, press "clear guide" in the menu.
+
 
 ## Notice
 - BezierEditing supports Point, Polyline, Polygon layer.
