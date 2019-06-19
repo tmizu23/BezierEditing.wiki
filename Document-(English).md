@@ -48,6 +48,7 @@ Undo the editing of the Bezier curve.
     - flip bezier line direction [right click on first anchor]
 6. Right click and enter attributes.  
 7. If you right click the feature again, you will be able to edit it with BezierEditing.
+    - If features overlap, the selected one takes precedence.
 8. You can also show "Smart Guide". Refer to the below.
 
 ## ![](images/freehandicon.svg) Freehand tool
