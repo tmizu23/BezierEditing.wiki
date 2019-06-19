@@ -84,6 +84,7 @@ Press the button to return the Bezier curve editing operation once.
 
 
 ## Smart Guide
+![](images/smartguide.gif)
 
 1. The menu of the Smart Guide can be displayed by [Ctrl + Right click] on Editing tool.
 2. Check "smart guide" to activate.
