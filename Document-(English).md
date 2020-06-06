@@ -102,8 +102,7 @@ Press the button to return the Bezier curve editing operation once.
 ## Notice
 - BezierEditing supports Point, Polyline, Polygon layer.
 - Change snap setting by QGIS properties as needed.
-- The CRS of the layer is anything.
-- The CRS of the project is unexpected latitude and longitude.
+- supported v1.3.0 ~~The CRS of the project is unexpected latitude and longitude.~~
 - supported v1.2.1 ~~Features created with other tools can not be converted to Bezier curves.~~
 - supported v1.2.1 ~~Features that have been edited by other tools can not be correctly converted to Bezier curves.~~
 - supported v1.2.1 ~~A polygon can not be reconverted unless it is finalized with the first and last anchors snapped.~~
