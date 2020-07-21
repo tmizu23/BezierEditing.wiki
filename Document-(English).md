@@ -84,19 +84,15 @@ Press the button to return the Bezier curve editing operation once.
 
 
 ## Smart Guide
-![](images/smartguide.gif)
+When adding an anchor, hold Ctrl and move the mouse to display the angle and distance from the anchor. The angle is the angle from the horizontal if the anchor is the second point, and the angle from the line between the two points if the anchor is the third point.
 
 1. The menu of the Smart Guide can be displayed by [Ctrl + Right click] on Editing tool.
-2. Check "smart guide" to activate.
-3. To enable snapping to angle or length, press "snap setting..." in the menu.
-    - Set angle and length snap unit. Angle unit is degree and Length unit is meter.
+2. To enable snapping to angle or length, press "guide setting..." in the menu.
+    - Set angle and length snap unit. Angle unit is degree and Length unit is project CRS unit.
     - If angle unit set to 45, snap to 45 degree interval.
-    - If length unit set to 100, snap to 100 meter interval.
+    - If length unit set to 60, snap to 60 meter interval on UTM and 60 second on WGS84.
     - If set to 0, no snapping.
-4. When you mouse over an anchor, the guide is enabled for that anchor.
-    - You can enable guides for multiple anchors.
-    - Snapping is enabled only for the last mouse over anchor.
-5. To clear the guide for anchor, press "clear guide" in the menu.
+3. To reset the guide snapping for anchor, press "reset guide" in the menu.
 
 
 ## Notice
