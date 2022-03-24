@@ -101,7 +101,7 @@ When adding an anchor, hold Ctrl and move the mouse to display the angle and dis
 ## Change the number of interpolation points
 Sets the number of points to interpolate between the anchors of a Bezier curve. The greater the number of points, the smoother the curve (collection of lines).
 
-**Bezier curves created with different values for the number of interpolation points will not be converted correctly, so be careful when changing values!**
+_**Bezier curves created with different values for the number of interpolation points will not be converted correctly, so be careful when changing values!**_
 
 1. in the Edit tool, [Ctrl + Right click] to display the menu.
 2. press "Other settings..."
