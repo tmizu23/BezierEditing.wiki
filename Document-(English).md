@@ -1,5 +1,5 @@
-BezierEditing is QGIS plugin for editing features using Bezier curves.
-
+BezierEditing is QGIS plugin for editing features using Bezier curves.  
+This tool approximates a Bezier curve by interpolating multiple points between anchors.
 
 ![BezierEditing](images/BezierEditing.png)
 
@@ -38,11 +38,15 @@ Undo the editing of the Bezier curve.
 4. Display the handle by the Show_Handle tool, and if you drag the handle, the shape of the Bezier curve will change.  
 5. In addition, you can edit with the following operations.   
     - ![](images/anchor.svg) add anchor [click]
+       - & move handles [click + drag]
+       - & move next handle only [click + drag with shift]
+       - & move a handle and delete next handle for a straight line [click + drag with alt]
     - ![](images/handle.svg) move anchor [drag]
     - ![](images/anchor_add.svg) insert anchor to bezier line [alt + click]
     - ![](images/anchor_del.svg) remove anchor from bezier line [shift + click]  
     - ![](images/anchor.svg) force to add anchor not moving anchor [ctrl + click]
     - ![](images/handle.svg) move handle [drag]
+       - move both handles [drag with alt]
     - ![](images/handle_add.svg) pull handle from anchor [alt + drag]
     - ![](images/handle_del.svg) delete handle [shift + click]
     - flip bezier line direction [right click on first anchor]
@@ -94,6 +98,14 @@ When adding an anchor, hold Ctrl and move the mouse to display the angle and dis
     - If set to 0, no snapping.
 3. To reset the guide snapping for anchor, press "reset guide" in the menu.
 
+## Change the number of interpolation points
+Sets the number of points to interpolate between the anchors of a Bezier curve. The greater the number of points, the smoother the curve (collection of lines).
+
+**Bezier curves created with different values for the number of interpolation points will not be converted correctly, so be careful when changing values!**
+
+1. in the Edit tool, [Ctrl + Right click] to display the menu.
+2. press "Other settings..."
+3. Enter the number of interpolation points. The default is 10.
 
 ## Notice
 - BezierEditing supports Point, Polyline, Polygon layer.
