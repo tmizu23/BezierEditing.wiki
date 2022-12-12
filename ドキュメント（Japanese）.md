@@ -38,8 +38,8 @@ BezierEditing はベジエ曲線でフィチャーを作成、編集できるQGI
 5. その他、以下の操作で編集できます。  
     - ![](images/anchor.svg) アンカーの追加 [クリック]
        - ＆ハンドルの移動 [クリック+ドラッグ]
-       - ＆次のハンドルのみ移動 [クリック+ドラッグ with shift]
-       - ＆次のハンドル削除 [クリック+ドラッグ with alt]
+       - ＆次のハンドルのみ移動 [クリック+ドラッグ with alt]
+       - ＆次のハンドル削除 [クリック+ドラッグ with shift]
     - ![](images/handle.svg) アンカーの移動 [ドラッグ]
     - ![](images/anchor_add.svg) アンカーの挿入 [alt + クリック]
     - ![](images/anchor_del.svg) アンカーの削除 [shift + クリック]  
