@@ -39,8 +39,8 @@ Undo the editing of the Bezier curve.
 5. In addition, you can edit with the following operations.   
     - ![](images/anchor.svg) add anchor [click]
        - & move handles [click + drag]
-       - & move next handle only [click + drag with shift]
-       - & move a handle and delete next handle for a straight line [click + drag with alt]
+       - & move next handle only [click + drag with alt]
+       - & move a handle and delete next handle for a straight line [click + drag with shift]
     - ![](images/handle.svg) move anchor [drag]
     - ![](images/anchor_add.svg) insert anchor to bezier line [alt + click]
     - ![](images/anchor_del.svg) remove anchor from bezier line [shift + click]  
