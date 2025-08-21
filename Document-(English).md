@@ -66,6 +66,13 @@ Undo the editing of the Bezier curve.
 6. Right click on the feature again and you will be able to edit it in BezierEditing.
 7. Freehand tools and editing tools can be switched between each other.
 
+### Streaming Mode
+You can switch to streaming mode, which allows drawing by simply moving the mouse.
+
+1. While the **Freehand** tool is selected, press **[Ctrl + Right Click]** on the screen to display the menu  
+2. Check **Streaming**  
+3. Click to start → Move the mouse → Click to finish → Right-click to confirm
+
 ## ![](images/spliticon.svg) Split tool
 ![](images/split.gif)
 
